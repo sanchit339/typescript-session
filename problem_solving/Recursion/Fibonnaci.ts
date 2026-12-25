@@ -1,0 +1,12 @@
+// Fibonaci using recursion
+
+var fibonacci_series = function (n : number)  :number[] {
+    if (n <= 1) {
+      return [0, 1];
+    } else {
+      var s = fibonacci_series(n - 1);
+      s.push(s[s.length - 1] + s[s.length - 2]);
+      return s.slice(0, n);
+    }
+  };
+  console.log(fibonacci_series(8));

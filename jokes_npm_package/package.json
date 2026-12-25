@@ -1,0 +1,14 @@
+{
+  "name": "chunk_norris_npm",
+  "version": "1.0.0",
+  "description": "The NPM package to get random jokes basesd on number of Jokes you pass as a parameter",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "hackint0sh"
+  ],
+  "author": "Sanchit Ingale",
+  "license": "ISC"
+}

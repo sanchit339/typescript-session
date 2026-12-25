@@ -1,0 +1,8 @@
+*.cph
+*.vscode
+*.out
+*.js
+out
+out/
+package-lock.json
+node_modules

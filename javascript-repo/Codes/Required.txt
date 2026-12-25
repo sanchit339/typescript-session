@@ -1,0 +1,20 @@
+The () Operator || w3 Schools
+Check the Equals = | == | === in String Objects
+
+ Array methods 
+ Object methods
+ Arrow functions
+ Exception Handling
+
+
+In 3.Object.js
+// Change Age in both
+  x.age = 10;
+
+
+curl --request GET \
+  --url 'https://api.collectapi.com/gasPrice/stateUsaPrice?state=WA' \
+  --header 'authorization: apikey your_token' \
+  --header 'content-type: application/json'
+
+  Token key : YOUR_API_KEY

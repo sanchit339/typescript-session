@@ -1,0 +1,19 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "TypeScript is a syntactic superset of JavaScript which adds static typing.\r     This basically means that TypeScript adds syntax on top of JavaScript, allowing developers to add types.",
+  "main": "1.Intro.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/lodash": "^4.17.5",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@types/node": "^20.14.5",
+    "lodash": "^4.17.21"
+  }
+}
